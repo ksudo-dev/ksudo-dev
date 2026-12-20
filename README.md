@@ -3,7 +3,7 @@
 Linux systems administration, infrastructure, and technical field notes. I taught myself Linux on old hardware and other people's hard-won guides; Sudo-Dev is me returning the favor — open source software, documentation, and tools, tested on real gear.
 
 - Site: https://sudo-dev.com
-- Projects: Provisionarr · Core Terminal · MeshCoP Console
+- Projects: Provisionarr · Core Terminal
 
 ## Support
 
