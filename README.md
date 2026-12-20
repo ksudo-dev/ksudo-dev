@@ -7,4 +7,6 @@ Linux systems administration, infrastructure, and technical field notes. I taugh
 
 ## Support
 
-If a guide or tool of mine saved you time, you can buy me a coffee: https://www.buymeacoffee.com/ksudo.dev — it covers test gear and the time to retest guides when firmware changes.
+If a guide or tool of mine saved you time, you can buy me a coffee — it covers test gear and the time to retest guides when firmware changes.
+
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/ksudo.dev)
